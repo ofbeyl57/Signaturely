@@ -6,7 +6,7 @@ Signaturely is a modern electronic signature platform that's been making waves i
 
 The platform focuses on helping individuals and businesses get documents signed without the headache. Whether you're a freelancer sending contracts, a small business owner closing deals, or part of a larger team managing workflows, Signaturely strips away the complexity that usually comes with e-signature software.
 
-![Uploading image.png…]()
+<img width="3020" height="1558" alt="image" src="https://github.com/user-attachments/assets/f33417bb-efbd-4435-922d-8f2bf434f40b" />
 
 What makes Signaturely stand out is its commitment to being user-friendly without sacrificing functionality. You get unlimited signatures, templates, and document storage even on lower-tier plans. The interface feels intuitive—like someone actually thought about how real people use these tools. Plus, it integrates with popular platforms like Google Drive, Dropbox, and various CRM systems, so it fits into workflows rather than forcing you to change everything.
 
